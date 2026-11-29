@@ -52,7 +52,7 @@
 ### Evidence
 ![dialog firing on reload](../findings/payloads/xss-dialog-firing-on-reload.png)
 
-# Finding 5: Unrestricted File Upload (DVWA, Low)
+## Finding 5: Unrestricted File Upload (DVWA, Low)
 
 - **Module:** Upload (`/DVWA/vulnerabilities/upload/`)
 - **Payload:** `shell.php` containing `<?php system($_GET["cmd"]); ?>`
@@ -65,7 +65,7 @@
 ![Upload success message](../findings/payloads/upload-successful.png)
 ![id output in browser](../findings/payloads/file-upload-id-output.png)
 
-# Finding 6: Brute Force (DVWA, Low)
+## Finding 6: Brute Force (DVWA, Low)
 
 - **Module:** Brute Force (`/DVWA/vulnerabilities/brute/`)
 - **Tool:** Hydra, http-get-form, rockyou.txt wordlist, authenticated with session cookie
