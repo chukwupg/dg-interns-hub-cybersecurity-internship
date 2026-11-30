@@ -27,8 +27,9 @@ dg-interns-hub-cybersecurity-internship/
 ├── week-1             
 ├── week-2
 ├── week-3
-├── week-4               
-└── week-5             
+├── week-4
+├── week-5               
+└── week-6             
 ```
 
 Each weekly folder has its own `README.md` that shows that week's structure and deliverables.
