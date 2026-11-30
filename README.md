@@ -15,7 +15,8 @@ My weekly labs, notes, writeups and reports from the **DG Interns Hub** cybersec
 | 3 | Endpoint logging: Sysmon, auditd and Snort | [week-3](week-3/) | Completed | https://lnkd.in/p/eviXVv_D |
 | 4 | SIEM in practice: Splunk, Wazuh, log ingestion | [week-4](/week-4/)| Completed | https://lnkd.in/p/e2SesuJN |
 | 5 | Phishing, malware triage, threat intelligence and incident response | [week-5](week-5/) | Complete | https://lnkd.in/p/eK8Zs4Yz |
-| 6 | Web Security and VAPT Basics | week-6 | In-progress | |
+| 6 | Web Security & VAPT Basics (DVWA, Metasploitable 2, Burp/ZAP) | week-6-web-security-vapt | Complete | https://lnkd.in/p/ee4bZW8v |
+| 7 | - | week-7 | In-progress |
 
 
 ## Repository structure
@@ -38,6 +39,7 @@ Each weekly folder has its own `README.md` that shows that week's structure and 
 - **Week 3:** Endpoint telemetry with Sysmon (Windows) and auditd (Linux), and Snort 3 rules mapped to MITRE ATT&CK T1046.
 - **Week 4:** Built a working SIEM pipeline in Splunk (log ingestion, SPL detections, scheduled alerts, dashboarding) and documented Wazuh architecture and a custom correlation rule.
 - **Week 5:** phishing header analysis, sandbox report reading, ATT&CK Navigator mapping, Atomic Red Team detection testing and incident reporting
+- **Week 6:** Web application security fundamentals and VAPT methodology; OWASP Top 10, SQLi, XSS, command injection, file upload, CVSS v3.1 scoring, and the gap between automated scanning and manual testing (DVWA, Metasploitable 2, Burp/ZAP, PortSwigger, TryHackMe)
 
 ## Ground rules
 - Free tools only.
