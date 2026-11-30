@@ -15,7 +15,7 @@ My weekly labs, notes, writeups and reports from the **DG Interns Hub** cybersec
 | 3 | Endpoint logging: Sysmon, auditd and Snort | [week-3](week-3/) | Completed | https://lnkd.in/p/eviXVv_D |
 | 4 | SIEM in practice: Splunk, Wazuh, log ingestion | [week-4](/week-4/)| Completed | https://lnkd.in/p/e2SesuJN |
 | 5 | Phishing, malware triage, threat intelligence and incident response | [week-5](week-5/) | Complete | https://lnkd.in/p/eK8Zs4Yz |
-| 6 | Web Security & VAPT Basics (DVWA, Metasploitable 2, Burp/ZAP) | week-6-web-security-vapt | Complete | https://lnkd.in/p/ee4bZW8v |
+| 6 | Web Security & VAPT Basics (DVWA, Metasploitable 2, Burp/ZAP) | [week-6](/week-6/ | Complete | https://lnkd.in/p/ee4bZW8v |
 | 7 | Web Application Testing | week-7 | In-progress |
 
 
