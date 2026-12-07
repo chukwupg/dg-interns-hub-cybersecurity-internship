@@ -8,7 +8,7 @@
 curl: (28) Connection timed out after 15004 milliseconds
 ```
 
-![testphp unavailable](../findings/juiceshop-and-testphp/testphp-unavailable.png)
+![testphp unavailable](../findings/burp-screenshots/testphp-unavailable.png)
 
 - **Conclusion:** the target appeared unavailable on my side and on the host, so recon could not be completed.
 
@@ -62,7 +62,7 @@ curl: (28) Connection timed out after 15004 milliseconds
 ### Screenshots: 
 
 **Sitemap**
-![site map](../findings/juiceshop-and-testphp/site-map-dvwa.png)
+![site map](../findings/burp-screenshots/site-map-dvwa.png)
 
-![HTTP history](../findings/juiceshop-and-testphp/http-history-dvwa.png)
+![HTTP history](../findings/burp-screenshots/http-history-dvwa.png)
 

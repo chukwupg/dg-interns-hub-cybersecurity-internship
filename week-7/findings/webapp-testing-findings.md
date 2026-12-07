@@ -28,8 +28,8 @@ The login endpoint builds its database query using unsanitized user input. Submi
 - Result: logged in as `admin@juice-sh.op` without knowing the real admin password.
 
 **Repeater request/response**
-![Juiceshop SQLi](../findings/juiceshop-and-testphp/juiceshop-repeater-sqli.png)
-![Login admin solved](../findings/juiceshop-and-testphp/juiceshop-login-admin.png)
+![Juiceshop SQLi](../findings/burp-screenshots/juiceshop-repeater-sqli.png)
+![Login admin solved](../findings/burp-screenshots/juiceshop-login-admin.png)
 
 **Impact**
 Full administrative account takeover without valid credentials. From the admin account, user data was viewable and other users' feedback could be deleted (see Observations below).
@@ -71,10 +71,10 @@ The basket endpoint does not verify that the requesting (authenticated) user own
 ### Evidence
 
 **Repeater id=1 response**
-![Juiceshop IDOR B1](../findings/juiceshop-and-testphp/juiceshop-idor-basket-1.png)
+![Juiceshop IDOR B1](../findings/burp-screenshots/juiceshop-idor-basket-1.png)
 
 **Repeater id=5 response**
-![Juiceshop IDOR B5](../findings/juiceshop-and-testphp/juiceshop-idor-basket-5.png)
+![Juiceshop IDOR B5](../findings/burp-screenshots/juiceshop-idor-basket-5.png)
 
 **Impact**
 Any authenticated user can view and modify another user's shopping basket, exposing their selected products and allowing tampering with their order.
@@ -109,10 +109,10 @@ The application configuration endpoint, which is intended for administrative use
 ### Evidence
 
 **Request/response with session cookie**
-![Session cookies intact](../findings/juiceshop-and-testphp/juiceshop-config-with-cookie.png)
+![Session cookies intact](../findings/burp-screenshots/juiceshop-config-with-cookie.png)
 
 **Request/response with session cookie removed**
-![Session cookies intact](../findings/juiceshop-and-testphp/juiceshop-config-without-cookie.png)
+![Session cookies intact](../findings/burp-screenshots/juiceshop-config-without-cookie.png)
 
 **Data Observed**
 - Application configuration settings
@@ -131,6 +131,7 @@ Exposure of internal configuration to unauthenticated users increases the attack
 - CWE-306: Missing Authentication for Critical Function
 
 **Secondary note:** While testing the search feature (`GET /rest/products/search?q=`) for reflected XSS, a crafted `<iframe>` payload caused a `500 Internal Server Error` disclosing the raw SQL query and a SQLite syntax error, confirming the search parameter is vulnerable to SQL injection (error-based, schema disclosure only - `CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N`, 5.3). Not pursued as a standalone finding due to overlap with Finding 1; documented here for completeness. 
+
 ---
 
 ## Finding 4: SQL Injection in Login ID Parameter (DVWA)
@@ -156,13 +157,13 @@ The SQL Injection page accepts a user ID and returns matching user records. The 
 ### Evidence
 
 **Proxy**
-![DVWA SQLi](../findings/juiceshop-and-testphp/dvwa-proxy-sqli-normal.png)
+![DVWA SQLi](../findings/burp-screenshots/dvwa-proxy-sqli-normal.png)
 
 **Repeater ID parameter modification `1' OR '1'='1`**
-![DVWA SQLi Repeater](../findings/juiceshop-and-testphp/dvwa-repeater-sqli-attack.png)
+![DVWA SQLi Repeater](../findings/burp-screenshots/dvwa-repeater-sqli-attack.png)
 
 **Sniper attack result showing column length**
-![DVWA SQLi Sniper attack](../findings/juiceshop-and-testphp/dvwa-sniper-attack-sqli.png)
+![DVWA SQLi Sniper attack](../findings/burp-screenshots/dvwa-sniper-attack-sqli.png)
 
 **Impact**
 An authenticated low-privilege user can extract the full contents of the backend user table, exposing all application usernames and associated data.
@@ -200,13 +201,13 @@ The reflected XSS page echoes the `name` parameter directly into the page withou
 ### Evidence
 
 **Browser execution alert box**
-![XSS alert box](../findings/juiceshop-and-testphp/xss-alert-box.png)
+![XSS alert box](../findings/burp-screenshots/xss-alert-box.png)
 
 **HTTP history request showing payload in parameter**
-![XSS](../findings/juiceshop-and-testphp/dvwa-proxy-xss.png)
+![XSS](../findings/burp-screenshots/dvwa-proxy-xss.png)
 
 **Repeater modified payload in parameter**
-![XSS 2](../findings/juiceshop-and-testphp/dvwa-repeater-xss-2.png)
+![XSS 2](../findings/burp-screenshots/dvwa-repeater-xss-2.png)
 
 **Impact**
 Since DVWA's session cookie (`PHPSESSID`) lacks the `HttpOnly` flag, a successful reflected XSS attack could be used to steal a victim's session cookie via a crafted link, enabling session hijacking. Exploitation requires a victim to click a malicious link (user interaction required).
@@ -242,10 +243,10 @@ The Weak Session ID page issues `dvwaSession` cookie values that follow a short,
 **Evidence**
 
 **Response headers for sessions `1`** 
-![Weak session ID 1](../findings/juiceshop-and-testphp/dvwa-proxy-weak-session-id-1.png)
+![Weak session ID 1](../findings/burp-screenshots/dvwa-proxy-weak-session-id-1.png)
 
 **Response headers for modified session ID `3`**
-![Weak session ID 3](../findings/juiceshop-and-testphp/dvwa-proxy-weak-session-id-3.png)
+![Weak session ID 3](../findings/burp-screenshots/dvwa-proxy-weak-session-id-3.png)
 
 **Impact**
 Session identifiers generated in a predictable, sequential manner could allow an attacker to enumerate and guess valid session values at scale. This test did not confirm full session hijacking (no victim-specific data or identity was observed to change with the guessed value), but the predictability itself is a meaningful weakness that would support brute-force session-guessing attacks in a real deployment.

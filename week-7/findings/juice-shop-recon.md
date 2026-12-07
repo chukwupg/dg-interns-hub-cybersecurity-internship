@@ -44,7 +44,7 @@
 ### Screenshots: 
 
 **Sitemap**
-![site map](../findings/juiceshop-and-testphp/site-map.png)
+![site map](../findings/burp-screenshots/site-map.png)
 
 **HTTP History**
-![HTTP history](../findings/juiceshop-and-testphp/http-history-juiceshop.png)
+![HTTP history](../findings/burp-screenshots/http-history-juiceshop.png)

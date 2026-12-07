@@ -16,13 +16,13 @@ Set up Burp Suite Community as an intercepting proxy, route Firefox through it w
 1. Download Burp Suite Community from the PortSwigger site (or use the copy bundled with Kali).
 2. Start it, choose **Temporary project**, then **Use Burp defaults**.
 
-![Burp installed and started](../Findings/burp-proxy-setup/burp-installed.png)
+![Burp installed and started](../Findings/burp-screenshots/burp-installed.png)
 
 ## 2. Confirm the proxy listener
 1. Go to **Proxy > Proxy settings**.
 2. Confirm the listener is `127.0.0.1:8080` and is running.
 
-![Proxy listener](../Findings/burp-proxy-setup/burp-listener.png)
+![Proxy listener](../Findings/burp-screenshots/burp-listener.png)
 
 ## 3. Install and configure FoxyProxy
 1. Install **FoxyProxy** from the Firefox add-ons page.
@@ -30,14 +30,14 @@ Set up Burp Suite Community as an intercepting proxy, route Firefox through it w
 3. Fill in: Title `Burp`, Type `HTTP`, Host `127.0.0.1`, Port `8080`.
 4. Click **Save**.
 
-![FoxyProxy add-on](../Findings/burp-proxy-setup/install-foxy-proxy-addon.png)
-![FoxyProxy Open](../findings/burp-proxy-setup/foxy-proxy-open.png)
-![Burp proxy entry saved](../Findings/burp-proxy-setup/burp-proxy-added.png)
+![FoxyProxy add-on](../Findings/burp-screenshots/install-foxy-proxy-addon.png)
+![FoxyProxy Open](../findings/burp-screenshots/foxy-proxy-open.png)
+![Burp proxy entry saved](../Findings/burp-screenshots/burp-proxy-added.png)
 
 ## 4. Turn the proxy on
 Select **Burp** from the FoxyProxy list so Firefox sends traffic to `127.0.0.1:8080`.
 
-![Burp selected in FoxyProxy](../Findings/burp-proxy-setup/burp-turned-on.png)
+![Burp selected in FoxyProxy](../Findings/burp-screenshots/burp-turned-on.png)
 
 ## 5. Install the Burp CA certificate
 Why: Burp re-signs HTTPS traffic with its own CA. The browser must trust that CA or every HTTPS site shows a certificate warning.
@@ -48,12 +48,12 @@ Why: Burp re-signs HTTPS traffic with its own CA. The browser must trust that CA
 4. Select `cacert.der`, tick **Trust this CA to identify websites**, and click **OK**.
 5. Confirm **PortSwigger CA** appears in the Authorities list.
 
-![cacert.der downloaded](../Findings/burp-proxy-setup/cacert-downloaded.png)
-![View certificates button](../Findings/burp-proxy-setup/view-certificates.png)
-![Import and trust dialog](../Findings/burp-proxy-setup/import-cacert.png)
-![PortSwigger CA listed](../Findings/burp-proxy-setup/cacert-imported.png)
+![cacert.der downloaded](../Findings/burp-screenshots/cacert-downloaded.png)
+![View certificates button](../Findings/burp-screenshots/view-certificates.png)
+![Import and trust dialog](../Findings/burp-screenshots/import-cacert.png)
+![PortSwigger CA listed](../Findings/burp-screenshots/cacert-imported.png)
 
-**HTTPS check:** Visiting an HTTPS site: issuer now show as PortSwigger CA. [[Confirm]]
+**HTTPS check:** Visiting an HTTPS site: issuer now show as PortSwigger CA. 
 
 ## 6. Intercept the DVWA login
 1. **Proxy > Intercept**: turn **Intercept on**.
@@ -64,12 +64,12 @@ Why: Burp re-signs HTTPS traffic with its own CA. The browser must trust that CA
 | Field | Observed |
 |---|---|
 | Method and path | POST /login |
-| Parameters sent | [[names only]] |
+| Parameters sent | username, password, Login, user_token |
 | Cookies set or sent | PHPSESSION |
 | Response status | 200 |
 
-![Intercepted login request](../Findings/burp-proxy-setup/dvwa-login-request.png)
-![HTTP history](../Findings/burp-proxy-setup/burp-http-history.png)
+![Intercepted login request](../Findings/burp-screenshots/dvwa-login-request.png)
+![HTTP history](../Findings/burp-screenshots/burp-http-history.png)
 
 ## Notes and cautions
 - DVWA runs over plain HTTP, so the certificate is not needed for this request. It matters for HTTPS targets.
