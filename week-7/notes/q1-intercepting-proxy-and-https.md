@@ -47,5 +47,5 @@
 - Burp Suite v2026.11.3 Community on Kali 2026.2, listener `127.0.0.1:8080` confirmed running.
 - Firefox routed through FoxyProxy entry "Burp" (HTTP, 127.0.0.1, 8080).
 - Installed `cacert.der` from `http://burpsuite`; "PortSwigger CA" appears in Firefox Authorities. Screenshot: [ca-imported](../findings/burp-proxy-setup/cacert-imported.png)
-- Intercepted the DVWA login POST on the isolated network (192.168.98.0/24): method: POST, path: /DVWA/login.php, parameter names: username, password, Login, user_token. Screenshot: [dvwa-login-intercepted](../findings/juiceshop-and-testphp/dvwa-login-intercepted.png)
+- Intercepted the DVWA login POST on the isolated network (192.168.98.0/24): method: POST, path: /DVWA/login.php, parameter names: username, password, Login, user_token. Screenshot: [dvwa-login-intercepted](../findings/burp-scrrenshots/dvwa-login-intercepted.png)
 - DVWA is served over HTTP, so this request did not use the CA. 

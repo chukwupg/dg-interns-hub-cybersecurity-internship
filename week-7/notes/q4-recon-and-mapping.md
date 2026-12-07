@@ -7,7 +7,7 @@
 | Active | Deliberately probing for more than what's linked (wordlists, forced browsing) | ffuf/gobuster directory discovery (Task 4) |
 
 ## robots.txt and sitemap.xml
-- Checked on lab targets: DVWA: no robots.txt (404), Juice Shop: not robot.txt
+- Checked on lab targets: DVWA: robots.txt present (200 OK), Juice Shop: no robot.txt 
 - Purpose: `robots.txt` tells search engine crawlers what not to index, but for an attacker, it's a hint at paths the owner doesn't want public (e.g. `/admin`). `sitemap.xml` lists pages the site wants indexed, which can reveal structure.
 
 ## JavaScript files
