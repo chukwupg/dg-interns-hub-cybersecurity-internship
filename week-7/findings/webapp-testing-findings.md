@@ -156,9 +156,6 @@ The SQL Injection page accepts a user ID and returns matching user records. The 
 
 ### Evidence
 
-**Proxy**
-![DVWA SQLi](../findings/burp-screenshots/dvwa-proxy-sqli-normal.png)
-
 **Repeater ID parameter modification `1' OR '1'='1`**
 ![DVWA SQLi Repeater](../findings/burp-screenshots/dvwa-repeater-sqli-attack.png)
 
