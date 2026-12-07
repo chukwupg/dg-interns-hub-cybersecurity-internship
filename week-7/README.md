@@ -19,8 +19,8 @@ Week 7/
 │   └── Burp Screenshots/        Proxy, Repeater, Intruder, site map, ffuf/gobuster screenshots
 ├── VAPT Report/                 12–15 page PDF + 8–10 slide deck
 ├── Cheat Sheet/                 HTTP header/status code cheat sheet
-├── Week7-Summary-Report.pdf     weekly overview
-├── Week7-Overview.pptx          weekly overview deck
+├── Week7-Report.pdf     weekly overview
+├── Week7-Presentation.pptx          weekly overview deck
 └── README.md                    this file
 ```
 
