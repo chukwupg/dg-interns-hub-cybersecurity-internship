@@ -43,4 +43,4 @@ None of DVWA's discovered paths were part of the original manual site map either
 ![Juiceshop filtered](../findings/burp-screenshots/ff-output-filtered-juiceshop.png)
 
 **DVWA result**
-![DVWA result](../findings/burp-screenshots/ff-output-dvwa.png)ss
+![DVWA result](../findings/burp-screenshots/ff-output-dvwa.png)
