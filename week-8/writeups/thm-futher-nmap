@@ -1,0 +1,29 @@
+# TryHackMe: Further Nmap (NSE & Firewall Evasion)
+
+**Room:** https://tryhackme.com/room/furthernmap 
+
+**Goal:** Go past basic scanning into NULL/FIN/Xmas scans, ICMP sweeps, the Nmap Scripting Engine (NSE), and firewall-evasion options.
+
+**Commands used:**
+```
+nmap -sn 192.168.0.0/24                  # ping sweep
+sudo nmap -sX -p 1-999 MACHINE_IP        # Xmas scan
+sudo nmap -sS -p 1-5000 MACHINE_IP       # SYN scan, first 5000 ports
+nmap -p 21 --script=ftp-anon MACHINE_IP  # NSE: check anonymous FTP
+nmap --script=vuln MACHINE_IP            # NSE vuln-category scripts
+nmap -Pn MACHINE_IP                      # skip host discovery (firewall evasion)
+```
+
+**Output:** Xmas/FIN/NULL scans behaved as expected on the Linux target (no response = open, RST = closed),  these scans are unreliable against Windows targets, which tend to RST regardless of real port state. `ftp-anon` confirmed whether anonymous FTP login was permitted. NSE scripts live under `/usr/share/nmap/scripts/`, searchable with `grep` against `script.db`.
+
+**Screenshot:** 
+![Room completed](../findings/thm-rooms/further-nmap.png)
+
+**What I learned:**
+- NSE turns Nmap from a port scanner into a lightweight vuln/enum engine (`--script=vuln`, `--script=ftp-anon`, etc.).
+- NULL/FIN/Xmas scans are OS-dependent and shouldn't be treated as universally reliable, good to know when choosing a scan technique on Windows vs Linux targets.
+- `-Pn` is essential when a firewall blocks host-discovery probes but the host is actually up.
+- Wireshark alongside Nmap makes the handshake/flag behaviour concrete instead of theoretical.
+
+### How this shows up in my lab
+- This is exactly how I turn Task 1's Nmap banner output into Q2's suspected-CVE table, `--script=vuln` and manual version cross-referencing against Metasploitable 2 (`192.168.98.133`) is the same workflow this room teaches.
