@@ -33,7 +33,7 @@ All matched my manual Nmap-based findings.
 
 - **rexec/rlogin/rsh findings (CVE-1999-0618/0651, rated 7.5 - 10.0 Critical)** - these CVE IDs are generic placeholders meaning "this inherently risky service is present," not a specific technical flaw. OpenVAS's severity rating overstates them as if they were exploitable bugs; the real risk is the service's cleartext, trust-based design, which is better described qualitatively than with a CVSS score.
 
-- **QWikiwiki, awiki, EasyPHP Webserver findings on port 80** - manually browsed http://192.168.98.133/ annd none of these services exist of the target host. Metasploitable2 only shipped DVWA, Mutillidae, TWiki, phpMyAdmin, and WebDAV, which confirmed these three to be signature false matches against the same Apache/PHP stack.
+- **QWikiwiki, awiki, EasyPHP Webserver findings on port 80** - manually browsed http://192.168.98.133/ and none of these services exist of the target host. Metasploitable2 only shipped DVWA, Mutillidae, TWiki, phpMyAdmin, and WebDAV, which confirmed these three to be signature false matches against the same Apache/PHP stack.
 
     ![Meta2 web services](../findings/enumeration/meta2-web-services.png)
 

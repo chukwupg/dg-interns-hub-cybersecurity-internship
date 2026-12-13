@@ -16,7 +16,7 @@
 | 22 | ssh | OpenSSH 4.7p1 Debian | No RCE CVE; weak/legacy ciphers only | No - auxiliary login/brute-force scanner only |
 | 23 | telnet | Linux telnetd | No CVE; cleartext auth by design | No |
 | 25 | smtp | Postfix smtpd | Generic STARTTLS plaintext-injection class issue (no specific exploit) | No |
-| 53 | domain | ISC BIND 9.4.2 | CVE-2008-1447 (DNS cache poisoning/Kaminsky vulnerability); CVE-2009-0696 (DNS dynamic update DoS, check Ubuntu package revision) | No module identified |
+| 53 | domain | ISC BIND 9.4.2 | CVE-2008-1447 (DNS cache poisoning/Kaminsky vulnerability); CVE-2009-0696 (DNS dynamic update DoS) | No module identified |
 | 80 | http | Apache 2.2.8 (Ubuntu) + bundled apps (TWiki, phpMyAdmin, and others) | App-level: PHP < 5.3.13 (CVE-2012-1823 etc.), TWiki (CVE-2008-5304/5305), phpMyAdmin XSS (CVE-2010-4480) | Partial - `exploit/unix/webapp/twiki_history` exists for some TWiki CVEs; `exploit/multi/http/php_cgi_arg_injection` targets CVE-2012-1823 if PHP CGI is enabled. Neither module's applicability to this exact installation is confirmed. |
 | 111 | rpcbind | RPC #100000 | No direct CVE/exploit | No |
 | 139/445 | netbios-ssn | Samba smbd 3.0.20-Debian | CVE-2007-2447 (usermap_script) | Yes - `exploit/multi/samba/usermap_script` |
