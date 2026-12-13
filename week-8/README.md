@@ -40,21 +40,24 @@ week-08-purple-team-capstone/
 - [x] Findings (Tasks 1 - 4)
 - [x] Detections (2 new rules - validated, Task 5)
 - [x] Cheat Sheet / Coverage Matrix (Task 6)
-- [ ] Capstone PDF report
-- [ ] Presentation (PPTX)
+- [x] Capstone PDF Report
+- [x] Capstone Presentation Deck (PPTX)
 - [ ] Demo recording (OBS)
+- [ ] Weekly PDF Report 
+- [ ] Weekly Presenation Deck (PPTX)
 - [ ] LinkedIn posts
 
 ## Links
-<!-- >
-### LinkedIn
-- Concept post: "What I learned by detecting my own attack" 
-    
 
-- Final post: My 8-week journey summary with the capstone report and demo link 
+### LinkedIn
+
+- **Concept post:** "What I learned by detecting my own attack" - https://lnkd.in/p/eY4GbJHY
+    
+<!-- >
+- **Final post:** My 8-week journey summary with the capstone report and demo link 
 <-->
 
 ### GitHub
-[DG Interns Hub Cybersecurity Inernship Repository](https://github.com/chukwupg/dg-interns-hub-cybersecurity-internship)
+- **Internship Root Repository:** [DG Interns Hub Cybersecurity Inernship Repository](https://github.com/chukwupg/dg-interns-hub-cybersecurity-internship)
 
-[Week 8 Capstone](https://github.com/chukwupg/dg-interns-hub-cybersecurity-internship/tree/main/week-8)
+- **Week 8 Repository:** [Week 8 Capstone](https://github.com/chukwupg/dg-interns-hub-cybersecurity-internship/tree/main/week-8)
