@@ -17,6 +17,7 @@ My weekly labs, notes, writeups and reports from the **DG Interns Hub** cybersec
 | 5 | Phishing, malware triage, threat intelligence and incident response | [week-5](week-5/) | Completed | https://lnkd.in/p/eK8Zs4Yz |
 | 6 | Web Security & VAPT Basics (DVWA, Metasploitable 2, Burp/ZAP) | [week-6](/week-6/) | Completed | https://lnkd.in/p/ee4bZW8v |
 | 7 | Web Application Testing | [week-7](/week-7/) | Completed | https://lnkd.in/p/egWUh4KH
+| 8 | **Capstone:** Network VAPT & Purple-Team Capstone | [week-8](/week-8/) | Completed | https://lnkd.in/p/eMz4Hk_q |
 
 
 ## Repository structure
@@ -29,8 +30,9 @@ dg-interns-hub-cybersecurity-internship/
 ├── week-3
 ├── week-4
 ├── week-5
-├── week-6               
-└── week-7             
+├── week-6
+├── week-7                
+└── week-8          (capstone)         
 ```
 
 Each weekly folder has its own `README.md` that shows that week's structure and deliverables.
@@ -43,6 +45,7 @@ Each weekly folder has its own `README.md` that shows that week's structure and 
 - **Week 5:** phishing header analysis, sandbox report reading, ATT&CK Navigator mapping, Atomic Red Team detection testing and incident reporting
 - **Week 6:** Web application security fundamentals and VAPT methodology; OWASP Top 10, SQLi, XSS, command injection, file upload, CVSS v3.1 scoring, and the gap between automated scanning and manual testing (DVWA, Metasploitable 2, Burp/ZAP, PortSwigger, TryHackMe)
 - **Week 7:** Manual web application testing with Burp Suite Community; proxy interception, Repeater, Intruder, directory discovery with ffuf, and CVSS 3.1-scored VAPT reporting.
+- **Week 8 (Capstone):** Network penetration testing (Nmap, OpenVAS, Metasploit) combined with purple-team detection engineering (Snort, Splunk, Sysmon, and Auditd); attack, detect, close the gap, validate.
 
 ## Ground rules
 - Free tools only.
