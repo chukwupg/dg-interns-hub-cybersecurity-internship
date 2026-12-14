@@ -44,7 +44,7 @@ week-08-purple-team-capstone/
 - [x] Capstone Presentation Deck (PPTX)
 - [ ] Demo recording (OBS)
 - [X] Weekly PDF Report 
-- [ ] Weekly Presenation Deck (PPTX)
+- [X] Weekly Presentation Deck (PPTX)
 - [ ] LinkedIn posts
 
 ## Links
