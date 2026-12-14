@@ -45,7 +45,7 @@ week-08-purple-team-capstone/
 - [x] Demo recording (OBS)
 - [x] Weekly PDF Report 
 - [x] Weekly Presentation Deck (PPTX)
-- [ ] LinkedIn posts
+- [x] LinkedIn posts
 
 ## Links
 
@@ -53,9 +53,7 @@ week-08-purple-team-capstone/
 
 - **Concept post:** "What I learned by detecting my own attack" - https://lnkd.in/p/eY4GbJHY
     
-<!-- >
-- **Final post:** My 8-week journey summary with the capstone report and demo link 
-<-->
+- **Final post:** My 8-week journey summary with the capstone report and demo link - https://lnkd.in/p/eMz4Hk_q
 
 ### GitHub
 - **Internship Root Repository:** [DG Interns Hub Cybersecurity Inernship Repository](https://github.com/chukwupg/dg-interns-hub-cybersecurity-internship)
