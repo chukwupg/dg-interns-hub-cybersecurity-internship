@@ -4,6 +4,8 @@ My weekly labs, notes, writeups and reports from the **DG Interns Hub** cybersec
 
 **Intern:** CHUKWU PRAISEGOD
 
+**Internship Duration:** 15/10/2026 - 15/12/2026 (2 Months) 
+
 **Links:** [LinkedIn](https://www.linkedin.com/in/chukwupg) · [Portfolio](https://chukwupg.github.io) · [Substack](https://chukwupg.substack.com)
 
 ## Progress
