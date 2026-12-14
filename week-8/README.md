@@ -42,9 +42,9 @@ week-08-purple-team-capstone/
 - [x] Cheat Sheet / Coverage Matrix (Task 6)
 - [x] Capstone PDF Report
 - [x] Capstone Presentation Deck (PPTX)
-- [ ] Demo recording (OBS)
-- [X] Weekly PDF Report 
-- [X] Weekly Presentation Deck (PPTX)
+- [x] Demo recording (OBS)
+- [x] Weekly PDF Report 
+- [x] Weekly Presentation Deck (PPTX)
 - [ ] LinkedIn posts
 
 ## Links
